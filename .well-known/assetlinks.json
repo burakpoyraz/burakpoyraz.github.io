@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.burakpoyraz.shoppingshare.debug",
+      "sha256_cert_fingerprints": [
+        "B9:D2:61:CA:14:01:3D:E2:C2:DB:3D:E4:9B:68:02:B7:46:9E:35:07:F4:6D:4B:E8:D6:06:99:D5:0E:27:B1:FE"
+      ]
+    }
+  }
+]
